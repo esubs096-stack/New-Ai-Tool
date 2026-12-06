@@ -1,0 +1,26 @@
+[project]
+name = "a64-architect-backend"
+version = "0.1.0"
+description = "A64 Architect AI T0 MVP Modular Monolith Backend"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "pydantic>=2.10.0",
+    "sqlalchemy>=2.0.36",
+    "alembic>=1.14.0",
+    "httpx>=0.28.0",
+    "shapely>=2.0.6",
+    "trimesh>=4.5.0",
+    "build123d>=0.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

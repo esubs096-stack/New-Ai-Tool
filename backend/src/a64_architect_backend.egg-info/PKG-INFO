@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: a64-architect-backend
+Version: 0.1.0
+Summary: A64 Architect AI T0 MVP Modular Monolith Backend
+Requires-Python: >=3.14
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: uvicorn[standard]>=0.32.0
+Requires-Dist: pydantic>=2.10.0
+Requires-Dist: sqlalchemy>=2.0.36
+Requires-Dist: alembic>=1.14.0
+Requires-Dist: httpx>=0.28.0
+Requires-Dist: shapely>=2.0.6
+Requires-Dist: trimesh>=4.5.0
+Requires-Dist: build123d>=0.8.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.3.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.24.0; extra == "dev"
